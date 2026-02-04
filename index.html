@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Nurse</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="sicky.js" defer></script>
+    <script src="turnpage.js" defer></script>
+</head>
+<body>
+
+    <button id="start" onclick="start()">Start</button>
+    <div>
+        <h2 class="gameover" id="gameoversign"></h2>
+        <p class="gameover" id="moneytot"></p>
+        <p class="gameover" id="reptot"></p>
+        <p  class="gameover" id="kidtot"></p>
+    </div>
+
+    <div id="student">
+        <img id="stu" src="">
+        <img id="background" src="image/background.png">
+        <p id="patientdesc"></p>
+    </div>
+
+    <div id="stats">
+        <p id="rep"><span>Reputation: 0</span></p>
+        <p id="money"><span>Money Amount: 0</span></p>
+        <p id="kidh"><span>Kids Helped: 0</span></p>
+        <p id="keepodd"><span>Keep Job Odds: 10%</span></p>
+    </div>
+
+    <img alt="tray" id="trayimage" src="image/tray.png">
+
+    <div id="tray">
+        <img src="" alt="" id="layer1" class="layers">
+        <img src="" alt="" id="layer2" class="layers">
+        <img src="" alt="" id="layer3" class="layers">
+        <img src="" alt="" id="layer4" class="layers">
+        <img src="" alt="" id="layer5" class="layers">
+    </div>
+
+    <div id="items">
+        <button type="button" id="tissue" onclick="additem(this, 4)"><img alt="tissue" src="image/tissue.png"></button>
+        <button type="button" id="meds" onclick="additem(this, 3)"><img alt="meds" src="image/meds.png"></button>
+        <button type="button" id="hydration" onclick="additem(this, 6)"><img alt="hydration" src="image/water.png"></button>
+        <button type="button" id="bandaid" onclick="additem(this, 0)"><img alt="bandaid" src="image/bandaid.png"></button>
+        <button type="button" id="lollypop" onclick="additem(this, 2)"><img alt="lollypop" src="image/lollipop.png"></button>
+        <button type="button" id="twezzers" onclick="additem(this, 5)"><img alt="twezzers" src="image/tweazerss.png"></button>
+        <button type="button" id="ice" onclick="additem(this, 1)"><img alt="ice" src="image/ice.png"></button>
+    </div>
+    <button id="admin" type="button" onclick="administer()">Give Cure</button>
+
+    <div id="medbook">
+        <button type="button" class="filebuttons" id="pullup" onclick="openit()">Check Files</button>
+        <button type="button" class="filebuttons" id="close" onclick="closeit()"><p></p></button>
+        <button type="button" class="filebuttons" id="changepage" onclick="changeit()"></button>
+        <img id="page" src="image/page1.png">
+    </div>
+
+    
+</body>
+</html>
